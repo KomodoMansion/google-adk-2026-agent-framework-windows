@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Google ADK 2026 logo" width="96"></p>
 <h1 align="center">Google ADK 2026</h1>
 <p align="center">Open-source, code-first Python framework for building, evaluating and deploying AI agents, with a graph workflow runtime, multi-agent hierarchies, MCP, A2A and live voice support</p>
+<p align="center"><b>Google ADK 2026 2.17.1 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -152,6 +153,14 @@ Locally in Docker with adk deploy docker --with_ui, to Google Cloud Run with adk
 From the project repository: assets/adk-web-dev-ui.png. It shows the ADK Web UI running a two-agent workflow on flower headlines, with the session stream on the left and the Info, State, Artifacts, Evals and Traces tabs above the event detail panel showing a critic's feedback grade.
 
 </details>
+
+<details>
+<summary>Where can I download Google ADK 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Google ADK 2026 2.17.1 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: google adk 2026 free download, google adk 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
