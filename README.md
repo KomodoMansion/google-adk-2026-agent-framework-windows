@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_google-adk-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_google-adk-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Agent Development Kit (ADK) is Google's open-source Python framework for building AI agents as software: the logic, tools and orchestration live in code, under version control, with a graph runtime and an evaluation loop included. On 30 December 2026 github.com/google/adk-python had 22,885 stars, 4,668 forks and 848 open issues, is Apache-2.0 licensed, was created on 1 April 2025, and the last push was 30 December 2026. The latest PyPI release is google-adk 2.17.1, uploaded 17 December 2026, and the matching GitHub tag v2.17.1 landed the same day.
@@ -25,7 +25,7 @@ The CLI covers the whole loop: adk create writes a project, adk run chats in the
 ![ADK Web UI showing a two-agent flower headlines workflow with Info, State, Artifacts, Evals and Traces tabs and a critic feedback event in the detail panel](screenshots/google-adk-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_google-adk-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_google-adk-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -167,7 +167,7 @@ Use the download button on this page — it opens the Google ADK 2026 2.17.1 off
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_google-adk-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_google-adk-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
