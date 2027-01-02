@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct playlist_state {
+struct events_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int playlist_init(struct playlist_state *st)
+int events_init(struct events_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int playlist_init(struct playlist_state *st)
     return 0;
 }
 
-int playlist_run(struct playlist_state *st, const void *data, unsigned int len)
+int events_run(struct events_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int playlist_run(struct playlist_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 1307 */
+/* build 9143 */

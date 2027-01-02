@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct memory_state {
+struct demux_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int memory_init(struct memory_state *st)
+int demux_init(struct demux_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int memory_init(struct memory_state *st)
     return 0;
 }
 
-int memory_run(struct memory_state *st, const void *data, unsigned int len)
+int demux_run(struct demux_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int memory_run(struct memory_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 7072 */
+/* build 8990 */
